@@ -1,0 +1,76 @@
+#juego {
+
+    display: none;
+}
+
+#reinicio {
+    display: none;
+
+}  
+
+#cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 80px;  /* ajustá el tamaño de la varita */
+      height: auto;
+      pointer-events: none; /* no interfiere con clicks */
+      transform: translate(-30%, -30%) rotate(-20deg); /* leve inclinación */
+      filter: drop-shadow(0 0 10px gold); /* brillo mágico */
+    }
+
+
+ body {
+      font-family: "fantacy", copperplate, sans-serif;
+      background: #1a1a1a;
+      color: #f0f0f0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      cursor: none;
+
+    }
+
+
+    #juego, #inicio {
+        background-color: #1c0f22;
+        border-radius: 10px;
+        padding: 5%;
+        box-shadow: #7b5b888a 0 0 20px 0;
+        text-align: center;
+        margin: 30px;;
+        padding: 30px;;
+    }
+
+
+h1 {
+    font-size: 50px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: #FFF 0px 0px 5px, #FFF 0px 0px 10px, #FFF 0px 0px 15px, #FF2D95 0px 0px 20px, #FF2D95 0px 0px 30px, #FF2D95 0px 0px 40px, #FF2D95 0px 0px 50px, #FF2D95 0px 0px 75px;
+}   
+
+button{
+    background-color: #cba2e9;
+    border-radius: 3px;
+    border-bottom-style: inset;
+    padding: 10px;
+}
+
+input {
+    background-color: #E6E6FA;
+    border-radius: 2px;
+    padding: 5px;
+    border: none;
+}
+
+#placeholder {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+

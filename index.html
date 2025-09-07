@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Harry Potter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img id ="cursor" src="imagenes/potter.png" alt ="varitaa">
+
+    <section>
+        <h1 id="titulo"> Trivia Harry Potter </h1>
+    </section>
+    <section>
+    <div id = "inicio">
+        <p>Apreta para comenzar el juego </p>
+        <button> Iniciar </button>
+    </div>
+  </section>
+
+  <section id="juego">
+
+    <div>
+        <p id="preguntas"></p>
+        <input type="text" id="respuestas" placeholder="escribí tu respuesta..">
+        <button id="enviar"> Enviar </button>
+        <p id= "mensaje"></p>
+        <p id="puntaje"></p>
+
+    </div>
+        <button id="reinicio" style="display: none;">Reiniciar Trivia</button>
+  </section>
+
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script  async src="java.js"></script>
+</body>
+</html>
